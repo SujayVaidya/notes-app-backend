@@ -10,6 +10,7 @@ export const env = {
   SUPABASE_JWT_SECRET: process.env.SUPABASE_JWT_SECRET || '',
   JWT_SECRET: process.env.JWT_SECRET || '',
   JWT_EXPIRES_IN: process.env.JWT_EXPIRES_IN || '7d',
+  CORS_ORIGIN: process.env.CORS_ORIGIN || '',
 };
 
 const REQUIRED_VARS = [
